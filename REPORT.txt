@@ -1,0 +1,70 @@
+Loaded 7,810,364 unique scanned accounts
+Known exposure: 7,810,363 accounts
+Scanned accounts with SignerList: 155,440
+
+==============================================================================
+XRPL QUANTUM EXPOSURE v4 — accounts with Balance >= 0 XRP
+Snapshot: 2026-04-26  |  v4 risk model (multi-sig + master-disabled aware)
+==============================================================================
+
+                                  Accounts       %         Effective XRP
+------------------------------------------------------------------------
+Quantum-EXPOSED                  5,685,298  72.79%        76,820,630,451
+Quantum-SAFE                     2,125,066  27.21%        23,163,292,707
+TOTAL                            7,810,364 100.00%        99,983,923,158
+
+  Share of XRP at risk: 76.83%
+
+Risk-class breakdown:
+Bucket                              Accounts       %         Effective XRP
+--------------------------------------------------------------------------
+EXPOSED_MASTER_ACTIVE              5,683,350  72.77%        40,220,437,182
+EXPOSED_QUORUM_REACHED                   242   0.00%        36,599,141,907
+EXPOSED_REGULAR_KEY                    1,706   0.02%             1,051,362
+SAFE_NEVER_SIGNED                  1,917,996  24.56%        18,672,586,051
+SAFE_ROTATED_AND_DISABLED            207,070   2.65%         4,490,706,656
+
+DORMANCY OF EXPOSED ACCOUNTS:
+Bucket              Accounts  % of exposed                   XRP   % exposed XRP
+--------------------------------------------------------------------------------
+dormant_5y+        1,333,624        23.48%         2,940,393,607           3.83%
+dormant_8y+          466,926         8.22%         1,957,564,331           2.55%
+dormant_10y+          72,114         1.27%           207,369,744           0.27%
+dormant_12y+          24,817         0.44%            38,715,122           0.05%
+pre_2014              14,710         0.26%            23,784,103           0.03%
+
+Last-signed YEAR distribution (exposed accounts):
+  2013:  14,710       23,784,103 XRP  
+  2014:  27,292       82,372,554 XRP  
+  2015:  23,848       76,071,047 XRP  
+  2016:  31,620       44,444,505 XRP  #
+  2017: 177,756    1,646,652,661 XRP  ######
+  2018: 297,573      419,355,292 XRP  ##########
+  2019: 283,042      135,678,604 XRP  #########
+  2020: 249,370      331,192,231 XRP  ########
+  2021: 740,414    1,243,486,919 XRP  #########################
+  2022: 414,185      889,500,238 XRP  ##############
+  2023: 353,314      878,153,854 XRP  ############
+  2024: 738,026    3,351,668,611 XRP  #########################
+  2025: 1,727,978   12,241,695,922 XRP  ############################################################
+  2026: 601,863   55,132,824,234 XRP  ####################
+
+*** QUANTUM 'LOST CAT' SET ***
+  Master active + master signed + dormant 5+ years
+  1,333,576 accounts holding 2,939,389,356 XRP
+
+GOOD ACTORS: 207,070 accounts disabled their master and use safe rotated key, holding 4,490,706,656 XRP
+
+MULTI-SIG QUORUM EXPOSED: 242 accounts holding 36,599,141,907 XRP
+  rB3WNZc45gxzW31zxfXdkx8HusAhoqscPn   5,000,000,236 XRP  q=4 ex_w=6/8
+  r9UUEXn3cx2seufBkDa8F86usfjWM6HiYp   5,000,000,220 XRP  q=4 ex_w=6/8
+  rDdXiA3M4mYTQ4cFpWkVXfc2UaAXCFWeCK   5,000,000,217 XRP  q=4 ex_w=6/8
+  rKDvgGUsNPZxsgmoemfrgXPS2Not4co2op   5,000,000,201 XRP  q=4 ex_w=5/8
+  rN8pqRwLYuuvY7pUHurybPC8P6rLqVsu6o   4,200,000,200 XRP  q=4 ex_w=5/8
+  rKwJaGmB5Hz24Qs2iyCaTdUuL1WsEXUWy5   4,000,000,201 XRP  q=4 ex_w=5/8
+  r9NpyVfLfUG8hatuCCHKzosyDtKnBdsEN3   3,000,000,207 XRP  q=4 ex_w=6/8
+  rMhkqz3DeU7GUUJKGZofusbrTwZe6bDyb1   3,000,000,204 XRP  q=4 ex_w=6/8
+  rMQ98K56yXJbDGv49ZSmW51sLn94Xe1mu1   1,330,027,112 XRP  q=4 ex_w=5/8
+  rKveEyR1SrkWbJX214xcfH43ZsoGMb3PEv     816,420,824 XRP  q=4 ex_w=6/8
+
+CSV: /root/xrpl_quantum/FINAL_v5_full.csv
