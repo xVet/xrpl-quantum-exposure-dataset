@@ -14,6 +14,8 @@ Per-account quantum-vulnerability classification for **all 7,810,364 XRPL accoun
 
 > **Note on line-count drift**: the four ledger-object sweeps (account_roots, signer_lists, escrow_objects) and the per-account exposure scan ran sequentially over ~3 days, so the snapshot ledger differs by a small number of ledgers between files (< 0.001 % drift). The classification CSV uses the per-account scan as its authoritative population.
 
+> 💾 The three large files (`account_classification.csv`, `account_roots_snapshot.jsonl`, `exposure_raw.jsonl`) are hosted on Hugging Face: **https://huggingface.co/datasets/xVetx/xrpl-quantum-exposure-dataset**
+
 `REPORT.txt` is the human-readable summary of the analysis.
 
 ## Headline numbers
